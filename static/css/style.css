@@ -1,0 +1,234 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+
+    background:
+    linear-gradient(rgba(5,15,30,0.80), rgba(5,15,30,0.85)),
+    url('https://images.unsplash.com/photo-1578575437130-527eed3abbec?q=80&w=1974&auto=format&fit=crop');
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    color: white;
+}
+
+/* NAVBAR */
+
+.navbar{
+    background: rgba(0,0,0,0.55) !important;
+    backdrop-filter: blur(8px);
+    padding: 15px 30px;
+}
+
+.navbar img{
+    transition: 0.3s;
+}
+
+.navbar img:hover{
+    transform: scale(1.05);
+}
+
+/* HERO */
+
+.hero{
+    margin-top: 120px;
+    margin-bottom: 120px;
+}
+
+.hero h1{
+    font-size: 75px;
+    font-weight: bold;
+    color: #00b7ff;
+    text-shadow: 0px 0px 20px rgba(0,183,255,0.6);
+}
+
+.hero p{
+    font-size: 24px;
+    margin-top: 25px;
+    color: #d9d9d9;
+}
+
+/* BOTONES */
+
+.btn-info,
+.btn-primary{
+    background: linear-gradient(45deg,#00b7ff,#0066ff);
+    border: none;
+    padding: 12px 30px;
+    border-radius: 12px;
+    font-weight: bold;
+    transition: 0.3s;
+    color: white;
+}
+
+.btn-info:hover,
+.btn-primary:hover{
+    transform: translateY(-3px);
+    box-shadow: 0px 10px 20px rgba(0,183,255,0.5);
+}
+
+/* TARJETAS */
+
+.card{
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    color: white;
+    transition: 0.4s;
+    min-height: 220px;
+}
+
+.card h3{
+    color: #00b7ff;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.card p{
+    color: #e5e5e5;
+}
+
+.card:hover{
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0px 20px 40px rgba(0,183,255,0.3);
+}
+
+/* BENEFICIOS */
+
+.beneficios{
+    margin-top: 120px;
+    padding: 80px 30px;
+    background: rgba(0,0,0,0.45);
+    backdrop-filter: blur(8px);
+}
+
+.beneficios h2{
+    color: #00b7ff;
+    font-size: 50px;
+    margin-bottom: 40px;
+    font-weight: bold;
+}
+
+.beneficios h4{
+    margin-top: 20px;
+    font-size: 28px;
+}
+
+/* FOOTER */
+
+.footer{
+    background: rgba(0,0,0,0.75);
+    padding: 25px;
+    text-align: center;
+    color: #bdbdbd;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .hero h1{
+        font-size: 45px;
+    }
+
+    .hero p{
+        font-size: 18px;
+    }
+
+    .card{
+        margin-bottom: 25px;
+    }
+}
+/* ========================= */
+/* RESPONSIVE CELULARES */
+/* ========================= */
+
+@media(max-width:768px){
+
+    /* HERO */
+
+    .hero{
+        margin-top: 60px;
+        margin-bottom: 60px;
+        padding: 20px;
+    }
+
+    .hero h1{
+        font-size: 38px;
+        line-height: 1.2;
+        text-align: center;
+    }
+
+    .hero p{
+        font-size: 18px;
+        text-align: center;
+    }
+
+    /* NAVBAR */
+
+    .navbar{
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .navbar img{
+        width: 180px;
+    }
+
+    /* TARJETAS */
+
+    .card{
+        margin-bottom: 25px;
+        min-height: auto;
+    }
+
+    .card h3{
+        font-size: 24px;
+    }
+
+    .card p{
+        font-size: 16px;
+    }
+
+    /* BENEFICIOS */
+
+    .beneficios{
+        padding: 50px 20px;
+    }
+
+    .beneficios h2{
+        font-size: 35px;
+    }
+
+    .beneficios h4{
+        margin-bottom: 25px;
+        font-size: 22px;
+    }
+
+    /* BOTONES */
+
+    .btn-info,
+    .btn-primary,
+    .btn-dark{
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    /* TABLAS */
+
+    table{
+        font-size: 14px;
+    }
+
+    /* CONTENEDORES */
+
+    .container{
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+}

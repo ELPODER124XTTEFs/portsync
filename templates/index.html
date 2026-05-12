@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PortSync</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-dark bg-dark px-4">
+
+        <img src="{{ url_for('static', filename='img/logo.png') }}" width="220">
+
+        <a href="/turnos" class="btn btn-info">
+            Reservar Turno
+        </a>
+
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero text-center container">
+
+        <h1>
+            Sistema Inteligente de Gestión Portuaria
+        </h1>
+
+        <p>
+            Plataforma digital para optimizar turnos,
+            reducir congestión y mejorar la logística portuaria.
+        </p>
+
+    </section>
+
+    <!-- TARJETAS -->
+    <section class="container mt-5">
+
+        <div class="row">
+
+            <!-- GESTION DE FILAS -->
+            <div class="col-md-4">
+
+                <a href="/filas" style="text-decoration:none; color:black;">
+
+                    <div class="card shadow p-4 text-center">
+
+                        <h3>🚛 Gestión de Filas</h3>
+
+                        <p>
+                            Control inteligente de ingreso de camiones al puerto.
+                        </p>
+
+                    </div>
+
+                </a>
+
+            </div>
+
+            <!-- GEOLOCALIZACION -->
+            <div class="col-md-4">
+
+                <a href="/mapa" style="text-decoration:none; color:black;">
+
+                    <div class="card shadow p-4 text-center">
+
+                        <h3>📍 Geolocalización</h3>
+
+                        <p>
+                            Monitoreo en tiempo real de vehículos y turnos.
+                        </p>
+
+                    </div>
+
+                </a>
+
+            </div>
+
+            <!-- DASHBOARD -->
+            <div class="col-md-4">
+
+                <a href="/dashboard" style="text-decoration:none; color:black;">
+
+                    <div class="card shadow p-4 text-center">
+
+                        <h3>📊 Dashboard KPI</h3>
+
+                        <p>
+                            Indicadores de productividad y congestión portuaria.
+                        </p>
+
+                    </div>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- BENEFICIOS -->
+    <section class="beneficios text-center">
+
+        <h2>
+            Beneficios de PortSync
+        </h2>
+
+        <div class="container">
+
+            <div class="row mt-5">
+
+                <div class="col-md-3">
+                    <h4>⏱ Menos Espera</h4>
+                </div>
+
+                <div class="col-md-3">
+                    <h4>🌱 Menos CO₂</h4>
+                </div>
+
+                <div class="col-md-3">
+                    <h4>📈 Más Productividad</h4>
+                </div>
+
+                <div class="col-md-3">
+                    <h4>🚢 Logística 4.0</h4>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer text-center">
+
+        <p>
+            © 2026 PortSync - Plataforma Inteligente Portuaria
+        </p>
+
+    </footer>
+
+</body>
+</html>
